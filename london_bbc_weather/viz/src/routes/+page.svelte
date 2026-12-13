@@ -7,6 +7,7 @@
     import RainProbabilityDist from '$lib/RainProbabilityDist.svelte';
     import TemperatureScatter from '$lib/TemperatureScatter.svelte';
     import TemperatureMAE from '$lib/TemperatureMAE.svelte';
+    import WeatherPredictor from '$lib/WeatherPredictor.svelte'
 
     let weatherData = [];
     let loading = true;
@@ -153,8 +154,40 @@
         as the event approaches.
     </p>
     <p>
-        One question then has to be asked: <strong> Can we predict whether a BBC forecast will be correct? <strong>
+        One question then has to be asked: <strong> Can I predict whether a BBC forecast will be correct? <strong>
     </p>
+    <p> To do this, I have trained two models to predict the temperature and the rain  (instead of the probability, just the condition), using some of the available features
+        and analyse the predictions against the actual conditions and BBC predictions. 
+    </p>
+    <p>
+        The first question is around temperature, where I measured how far from the actual temperature the prediction was, with the goal of being within 1°C.
+        Are we always able to predict temperature within 1°C range?
+        Short answer is: not always, it depends mainly on the pressure and the horizon hours.
+    </p>
+
+
+    <div style="display: flex; gap: 24px; width: 100%; margin: 24px 0;">
+        <!-- Plot 1 -->
+        <div style="flex: 1; background: white; padding: 16px; border-radius: 12px; border: 1px solid #e5e7eb;">
+            <h3 style="font-size: 14px; font-weight: bold; color: #374151; margin-bottom: 8px;">Temperature Prediction vs Horizon Hours</h3>
+            <img src="/src/lib/assets/temperature_horizon.svg" alt="Temperature Prediction vs Horizon Hours" style="width: 100%; height: auto;" />
+        </div>
+        
+        <!-- Plot 2 -->
+        <div style="flex: 1; background: white; padding: 16px; border-radius: 12px; border: 1px solid #e5e7eb;">
+            <h3 style="font-size: 14px; font-weight: bold; color: #374151; margin-bottom: 8px;">Temperature Prediction vs Pressure</h3>
+            <img src="/src/lib/assets/temperature_pressure.svg" alt="Temperature Prediction vs Pressure" style="width: 100%; height: auto;" />
+        </div>
+    </div>
+
+    <p>
+        As shown in the plots above:
+    </p>
+    <ul>
+        <li> up to 198h before the event, LightGBM predictions is (almost always) within 2°C from the actual temperature, being signicantly better (up to 0.8°C) than the BBC predictions from 90h to 198h before the event. Closer to it, both predictors are within 1°C from the actual temperature up to 48h before the event; </li>
+-       <li> the model is much better at predicting when the pressure is between 990-1020hPa (up to 1.2°C better than BBC), but it gets worse (up to 0.5°C than BBC) with higher pressures. </li>
+    </ul>
+    <WeatherPredictor data={weatherData} />
 
 {/if}
 
