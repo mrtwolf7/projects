@@ -1,0 +1,15 @@
+[
+  {
+    "id": "prince-charles",
+    "name": "Prince Charles Cinema",
+    "neighbourhood": "Leicester Square",
+    "address": "7 Leicester Place, London WC2H 7BY",
+    "lat": 51.5115,
+    "lon": -0.1301,
+    "nearest_station": "Leicester Square",
+    "website": "https://princecharlescinema.com",
+    "scraper": "prince_charles",
+    "tags": ["repertory", "35mm", "70mm", "sing-along", "cult", "marathons"],
+    "blurb": "Central London's wild-card cinema: cult classics, double bills, all-nighters and sing-alongs at low prices. Membership is cheap and gets you priority booking."
+  }
+]
