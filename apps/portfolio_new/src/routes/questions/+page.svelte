@@ -5,7 +5,7 @@
   let visible = $derived(selected === 'All' ? questions : questions.filter((question) => question.category.startsWith(selected)));
 </script>
 <svelte:head><title>Questions — Tiziano Lupo</title><meta name="description" content="Questions, curiosities and ideas for future data investigations." /></svelte:head>
-<section class="page-intro"><p class="eyebrow">THE OPEN NOTEBOOK / 03</p><h1>Things worth <em>figuring out.</em></h1><p>A collection of questions that have caught my attention. Some might become projects; others might simply remain interesting questions. The point is to keep looking.</p></section>
+<section class="page-intro"><p class="eyebrow">THE OPEN NOTEBOOK / 03</p><h1><em>Open questions.</em></h1><p>I might investigate these in the future: some might become projects, others might simply remain questions. I am adding them here to keep track of them.</p></section>
 <div class="topic-bar"><span>TOPICS</span>{#each topics as topic}<button class:active={selected === topic} onclick={() => selected = topic}>{topic}</button>{/each}</div>
 <div class="question-list">{#each visible as question, i}<article class="question-card"><span class="number">{String(i + 1).padStart(2, '0')}</span><div class="question-copy"><p class="category">{question.category}</p><h2>{question.title}</h2><p>{question.note}</p></div><span class="question-status">{question.status}</span></article>{/each}</div>
 <div class="suggestion"><span>AN OPEN INVITATION</span><p>Have an interesting dataset, an unexpected observation or a question that deserves a closer look?</p><a href="https://github.com/mrtwolf7/projects" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div>
