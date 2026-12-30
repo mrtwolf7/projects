@@ -5,7 +5,7 @@
 
   const navigation = [
     { label: 'Projects', href: '/projects' },
-    { label: 'Lab', href: '/lab' },
+    { label: 'In progress', href: '/lab' },
     { label: 'Questions', href: '/questions' },
     { label: 'About', href: '/about' }
   ];

@@ -1,8 +1,8 @@
 <script lang="ts">
   import { labProjects } from '$lib/data/lab';
 </script>
-<svelte:head><title>The Lab — Tiziano Lupo</title><meta name="description" content="Ongoing investigations, progress notes and next steps." /></svelte:head>
-<section class="page-intro"><p class="eyebrow">WORK IN PROGRESS / 02</p><h1>The lab <em>is never closed.</em></h1><p>A look behind the finished work: active investigations, what I'm learning, and what I want to try next. Progress is rarely a straight line, so this is where the thinking lives.</p></section>
+<svelte:head><title>In progress — Tiziano Lupo</title><meta name="description" content="Ongoing investigations, progress notes and next steps." /></svelte:head>
+<section class="page-intro"><p class="eyebrow">WORK IN PROGRESS / 02</p><h1><em>Actively working on these.</em></h1><p>These are projects I am reiterating on: deeper investigations and what I want to try next. These are already existing projects that I have only really drafted.</p></section>
 <div class="lab-list">{#each labProjects as project, i}<article class="lab-card"><div class="lab-card-head"><span>{project.category}</span><span class="status"><i></i>{project.status}</span></div><div class="lab-card-body"><div class="lab-index">0{i + 1}</div><div class="lab-content"><h2>{project.title}</h2><p class="description">{project.description}</p><div class="focus"><span class="label">CURRENT FOCUS</span><p>{project.focus}</p></div><div class="next"><span class="label">WHAT'S NEXT</span><ul>{#each project.next as step}<li>{step}</li>{/each}</ul></div></div></div><div class="lab-card-foot"><span>LAST UPDATED · {project.updated}</span><span>ONGOING INVESTIGATION</span></div></article>{/each}</div>
 <div class="closing-note"><span>FIELD NOTE</span><p>Projects move at different speeds. This page is a record of the process, not a promise of a publication date.</p></div>
 <style>

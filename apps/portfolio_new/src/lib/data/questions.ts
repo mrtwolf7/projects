@@ -7,27 +7,27 @@ export type Question = {
 
 export const questions: Question[] = [
   {
-    title: "How predictable is a tennis player's second serve?",
-    category: "Sport · Tennis",
-    note: "Could serve placement, speed and match context reveal patterns that are difficult to spot by watching alone?",
+    title: "The pop corn project",
+    category: "Food · Time",
+    note: "What is the right combination of time and temperature to get the most pop corns popped and the least burnt",
     status: "To explore"
   },
   {
-    title: "How much does a transport network shape a city's accessibility?",
-    category: "Cities · Mobility",
-    note: "What changes when accessibility is measured by the journeys people can actually make, rather than distance alone?",
+    title: "Words of love",
+    category: "Music",
+    note: "How have the Beatles lyrics changed over time",
     status: "To explore"
   },
   {
-    title: "When should we trust a weather forecast?",
-    category: "Weather · Data quality",
-    note: "Can forecast confidence be better understood by looking at horizon, location and weather conditions together?",
-    status: "Connected to the lab"
-  },
-  {
-    title: "What makes a film commercially successful?",
-    category: "Film · Economics",
-    note: "How much can budget, genre, release timing and other available information tell us about box-office outcomes?",
+    title: "Can AI predict (movie) taste",
+    category: "Movies",
+    note: "How much context does AI need to correctly predict (and within what margin) the score of a new movie on Rotten Tomatoes for instance",
     status: "To explore"
-  }
+  },
+    {
+    title: "Can AI clock movie references",
+    category: "Movies",
+    note: "Is AI good at catching visual references in movies? Idea is to start with couple of episodes from The Simpsons",
+    status: "To explore"
+  },  
 ];

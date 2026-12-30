@@ -12,17 +12,29 @@ export type LabProject = {
 
 export const labProjects: LabProject[] = [
   {
-    title: "Understanding weather forecast accuracy",
+    title: "BBC London weather",
     slug: "weather-forecast-accuracy",
     category: "Weather · Predictive modelling",
-    status: "Active investigation",
+    status: "Project refining",
     updated: "December 2026",
-    description: "A longer-running investigation into how forecast accuracy changes with prediction horizon, using snapshots of forecasts alongside observed weather.",
+    description: "When is the BBC weather the most accurate? I ran this analysis for London over summer 2026",
     focus: "Understanding forecast errors at different prediction horizons and how the original forecast changes as an event gets closer.",
     next: [
-      "Normalise and inspect the weather variables",
-      "Create train/test splits by forecast event to avoid leakage",
-      "Compare baseline approaches across forecast horizons"
+      "Import the project in vercel"
+    ],
+    progress: 0
+  },
+  {
+    title: "F1 analysis",
+    slug: "f1-analysis",
+    category: "Sport · Data analysis",
+    status: "Project migration",
+    updated: "December 2026",
+    description: "F1 analysis over predictability trends",
+    focus: "An exploration of race outcomes and predictability over time, using historical Formula 1 data.",
+    next: [
+      "Import the project in vercel",
+      "Build the predictive part?"
     ],
     progress: 0
   }

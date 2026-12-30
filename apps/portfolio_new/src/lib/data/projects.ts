@@ -11,6 +11,7 @@ export type Project = {
   repoUrl?: string;
   scriptUrl?: string;
   featured?: boolean;
+  image?: string;
   accent: string;
   visual: string;
   question: string;
@@ -98,6 +99,7 @@ export const projects: Project[] = [
     stack: ["Svelte", "D3", "Pandas"],
     accent: "red",
     visual: "05",
+    image: "/images/mcenroe.jpeg",
     question: "Which players have the most distinctive or effective second serves?",
     approach: ["Compare second-serve performance", "Explore player-level differences", "Identify interesting historical comparisons"]
   },
